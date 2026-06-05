@@ -68,7 +68,9 @@ Visualization:
 Created visual representations using Matplotlib
 Used different charts:
 Bar chart → Department-wise performance
-Histogram → Distribution of marks
+Histogram → Distribution of marks<img width="242" height="820" alt="image" src="https://github.com/user-attachments/assets/3d825d37-bdad-4f23-9134-7e9e48fe2bbe" />
+<img width="242" height="820" alt="image" src="https://github.com/user-attachments/assets/dce3c281-7ba0-491d-ba2c-853eedc6eaf5" />
+
 Scatter plot → Attendance vs Average
 Made data easy to understand visually
 Highlighted key insights and trends
@@ -89,23 +91,4 @@ The analysis also shows that students with good attendance tend to get better ma
 The graphs like bar chart, histogram, and scatter plot helped to easily understand the data and identify patterns.
 Overall, the project helps to understand student performance and improves data analysis skills.
 
-
-plt.scatter(df["Attendance"],df["Average"])
-plt.show()
-
-import numpy as np
-import pandas as pd
-import matplotlib.pyplot as plt
-from faker import Faker
-
-fake=Faker()
-
-![Uploading Screenshot 2026-06-05 133458.png…]()
-<img width="1098" height="659" alt="Screenshot 2026-06-05 133524" src="https://github.com/user-attachments/assets/e8c5ea53-11d8-40a1-ab62-79c413fe63d3" />
-<img width="1011" height="646" alt="Screenshot 2026-06-05 133851" src="https://github.com/user-attachments/assets/6f3c1b5c-9774-40ca-b498-a575855f3130" />
-<img width="996" height="638" alt="Screenshot 2026-06-05 133924" src="https://github.com/user-attachments/assets/40fbf26f-d6be-4353-b716-744cbc2f82b0" />
-
-
-
-
-
+<img width="242" height="820" alt="image" src="https://github.com/user-attachments/assets/64a76ade-0285-4866-b6c4-91b744079180" />
