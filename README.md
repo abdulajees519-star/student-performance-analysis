@@ -99,3 +99,13 @@ import matplotlib.pyplot as plt
 from faker import Faker
 
 fake=Faker()
+
+![Uploading Screenshot 2026-06-05 133458.png…]()
+<img width="1098" height="659" alt="Screenshot 2026-06-05 133524" src="https://github.com/user-attachments/assets/e8c5ea53-11d8-40a1-ab62-79c413fe63d3" />
+<img width="1011" height="646" alt="Screenshot 2026-06-05 133851" src="https://github.com/user-attachments/assets/6f3c1b5c-9774-40ca-b498-a575855f3130" />
+<img width="996" height="638" alt="Screenshot 2026-06-05 133924" src="https://github.com/user-attachments/assets/40fbf26f-d6be-4353-b716-744cbc2f82b0" />
+
+
+
+
+
